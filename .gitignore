@@ -1,0 +1,37 @@
+# ==============================================================================
+# 대학 캠퍼스 택시 동승 매칭 및 정산 관리 시스템 (.gitignore)
+# ==============================================================================
+
+# 1. 환경변수 및 DB 접속 민감정보 (절대 커밋 금지)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 2. Python 가상환경 및 바이트코드 캐시
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# 3. MySQL Workbench 백업 및 임시 로그 파일
+*.mwb.bak
+*.mwb.beforefix
+*.log
+*.tmp
+
+# 4. IDE 및 운영체제 생성 파일
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

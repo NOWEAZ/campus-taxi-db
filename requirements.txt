@@ -1,0 +1,16 @@
+# 대학 캠퍼스 카풀/택시 매칭 및 정산 관리 시스템 의존성 목록
+
+# MySQL 순수 파이썬 드라이버
+pymysql>=1.1.0
+
+# MySQL 8.0 기본 인증 플러그인(caching_sha2_password) 지원에 필수
+cryptography>=42.0.0
+
+# .env 환경변수 파일 로드
+python-dotenv>=1.0.1
+
+# 데이터 조회 결과 표 처리 및 집계
+pandas>=2.2.0
+
+# 웹 대시보드 및 매칭/정산 UI 프레임워크
+streamlit>=1.36.0
